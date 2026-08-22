@@ -1,0 +1,37 @@
+system	role	exists	bytes	included_in_compact_release	reason
+LUT1	raw production trajectory	YES	985688384	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT1	PBC-processed trajectory used for corrected structural analyses	YES	974867060	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT1	trajectory prepared for endpoint-energy workflow	YES	49206312	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT1	last-100-ns trajectory when present	NO		NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT1	gmx_MMPBSA selected trajectory	YES	49206312	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+LUT1	gmx_MMPBSA generated complex trajectory	YES	3520448	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+LUT2	raw production trajectory	YES	985940572	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT2	PBC-processed trajectory used for corrected structural analyses	YES	975117472	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT2	trajectory prepared for endpoint-energy workflow	YES	49218772	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT2	last-100-ns trajectory when present	NO		NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT2	gmx_MMPBSA selected trajectory	YES	49218772	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+LUT2	gmx_MMPBSA generated complex trajectory	YES	3529692	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+LUT3	raw production trajectory	YES	985805464	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT3	PBC-processed trajectory used for corrected structural analyses	YES	974984896	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT3	trajectory prepared for endpoint-energy workflow	YES	49212152	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT3	last-100-ns trajectory when present	NO		NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+LUT3	gmx_MMPBSA selected trajectory	YES	49212152	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+LUT3	gmx_MMPBSA generated complex trajectory	YES	3526296	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP1	raw production trajectory	YES	985916612	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP1	PBC-processed trajectory used for corrected structural analyses	YES	975074776	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP1	trajectory prepared for endpoint-energy workflow	YES	49216572	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP1	last-100-ns trajectory when present	YES	487780112	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP1	gmx_MMPBSA selected trajectory	YES	49216572	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP1	gmx_MMPBSA generated complex trajectory	YES	3545412	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP2	raw production trajectory	YES	985837432	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP2	PBC-processed trajectory used for corrected structural analyses	YES	975013672	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP2	trajectory prepared for endpoint-energy workflow	YES	49213292	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP2	last-100-ns trajectory when present	NO		NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP2	gmx_MMPBSA selected trajectory	YES	49213292	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP2	gmx_MMPBSA generated complex trajectory	YES	3549916	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP3	raw production trajectory	YES	985749032	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP3	PBC-processed trajectory used for corrected structural analyses	YES	974950296	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP3	trajectory prepared for endpoint-energy workflow	YES	58688724	NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP3	last-100-ns trajectory when present	NO		NO	Full trajectory binaries are not stored in Git; the repository contains the compact derived time series, structures and endpoint-energy tables used for interpretation.
+NAGP3	gmx_MMPBSA selected trajectory	YES	49210744	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.
+NAGP3	gmx_MMPBSA generated complex trajectory	YES	3547900	NO	Trajectory binary is not stored in Git; tabulated endpoint-energy outputs are included.

@@ -1,0 +1,13 @@
+figure_id	role	title	source_data	formats
+FigM1_Protein_CA_RMSD	main	Protein Cα RMSD across 200 ns	02_figure_data/FigM1_Protein_CA_RMSD.csv	pdf,svg,tiff
+FigM2_Ligand_Pose_RMSD	main	Ligand pose RMSD after protein-backbone fitting	02_figure_data/FigM2_Ligand_Pose_RMSD.csv	pdf,svg,tiff
+FigM3_Protein_RMSF	main	Per-residue protein RMSF	02_figure_data/FigM3_Protein_RMSF.csv	pdf,svg,tiff
+FigM4_Radius_of_Gyration	main	Protein radius of gyration across 200 ns	02_figure_data/FigM4_Radius_of_Gyration.csv	pdf,svg,tiff
+FigM5_Ligand_Bound_Context_SASA	main	Ligand solvent-accessible surface in the Protein+UNL surface	02_figure_data/FigM5_Ligand_Bound_Context_SASA.csv	pdf,svg,tiff
+FigM6_Protein_Ligand_HBonds	main	Protein–ligand hydrogen-bond count across 200 ns	02_figure_data/FigM6_Protein_Ligand_HBonds.csv	pdf,svg,tiff
+FigM7_MMGBSA_Endpoint	main	MM/GBSA endpoint-energy estimates (igb=2, OBC1)	02_figure_data/FigM7_MMGBSA_Endpoint.csv	pdf,svg,tiff
+FigM8_MMPBSA_Endpoint	main	MM/PBSA endpoint-energy estimates	02_figure_data/FigM8_MMPBSA_Endpoint.csv	pdf,svg,tiff
+FigS1_Protein_Backbone_RMSD	supplementary	Protein backbone RMSD across 200 ns	02_figure_data/FigS1_Protein_Backbone_RMSD.csv	pdf,svg,tiff
+FigS2_Protein_Bound_Context_SASA	supplementary	Protein SASA within the Protein+UNL surface	02_figure_data/FigS2_Protein_Bound_Context_SASA.csv	pdf,svg,tiff
+FigS3_Ligand_Self_Fitted_Conformational_RMSD	supplementary	Ligand self-fitted conformational RMSD (not pose displacement)	02_figure_data/FigS3_Ligand_Self_Fitted_Conformational_RMSD.csv	pdf,svg,tiff
+FigS4_Pose_vs_SelfFit_Last100ns	supplementary	Pose displacement versus ligand self-fitted conformational RMSD	02_figure_data/FigS4_Pose_vs_SelfFit_Last100ns.csv	pdf,svg,tiff

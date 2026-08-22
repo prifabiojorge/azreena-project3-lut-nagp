@@ -1,0 +1,15 @@
+Dataset packaging Python: 3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]
+Dataset package generated UTC: 2026-08-22T14:08:35.558757+00:00
+LUT1 production GROMACS version: 2024.3
+LUT1 endpoint evidence: versions
+LUT2 production GROMACS version: 2024.3
+LUT2 endpoint evidence: versions
+LUT3 production GROMACS version: 2024.3
+LUT3 endpoint evidence: versions
+NAGP1 production GROMACS version: 2024.3
+NAGP1 endpoint evidence: versions
+NAGP2 production GROMACS version: 2024.3
+NAGP2 endpoint evidence: versions
+NAGP3 production GROMACS version: 2024.3
+NAGP3 endpoint evidence: versions
+Structural-analysis environment used for the corrected analysis: GROMACS 2025.3-conda_forge.

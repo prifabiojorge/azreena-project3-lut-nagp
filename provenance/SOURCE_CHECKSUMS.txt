@@ -1,0 +1,8 @@
+# Source package checksums
+
+These checksums identify the larger local packages from which this GitHub repository was assembled. The packages themselves are not stored in Git.
+
+COMPLETE_REPRODUCIBILITY_PACKAGE_SHA256=19147b951461f5db9b9095d3606b34547cf637ce83f7c0afeb2fb4e672bd0335
+RESULTS_AND_FIGURES_PACKAGE_SHA256=719e0a9e9e06683778850a9268c9e8fe78e1cb7ac1bc51b0fccc365bf578732d
+
+The production molecular-dynamics trajectories were not rerun during the analysis revision.

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the associated article and archival data record once available.
+  Until then, cite this repository version.
+title: "Molecular dynamics and endpoint binding-energy data for LUT and NAGP-labelled protein–ligand systems"
+type: dataset
+authors:
+  - family-names: Ferreira
+    given-names: "Fábio Jorge de Nazaré"
+    affiliation: "Universidade Federal do Amazonas (UFAM), Brazil"
+repository-code: "https://github.com/prifabiojorge/lut-nagp-molecular-dynamics-data"
+version: "1.0.0"
+date-released: 2026-08-22

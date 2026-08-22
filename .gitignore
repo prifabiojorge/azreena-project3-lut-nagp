@@ -1,0 +1,17 @@
+# Local/editor files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# MD trajectory/restart binaries are deliberately not versioned here
+*.xtc
+*.trr
+*.tng
+*.cpt
+*.edr
+
+# Local publication build workspaces
+publication_release/
